@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+
+lightning_logs/
+
+*.pth
+*.pt
+*.ckpt
+
+fencing_stance_dataset/
+test/
+
+.DS_Store
+
+# Editor/server folders
+.cursor-server/
+.idea/
+.lightning_studio/
+.vscode-server/
+.vscode/
+.windsurf-server/
